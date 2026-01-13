@@ -1,0 +1,32 @@
+# Core
+import numpy as np
+import pandas as pd
+
+# Visualization
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Preprocessing and modeling
+from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score, GridSearchCV
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+from sklearn.metrics import accuracy_score, precision_score, classification_report, ConfusionMatrixDisplay
+from sklearn.impute import SimpleImputer
+
+# Candidate models
+from sklearn.linear_model import LogisticRegression
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier
+
+# For reproducibility
+RANDOM_STATE = 42
+
+pd.read_csv('C:\Users\abdul\OneDrive\Desktop\LISRC-EXM\Data Science and Machine Learning Exam\Python - Task\loan.csv') = pd.read_csv
+# Replace 'train.csv' with your actual training file path
+df = pd.read_csv('train.csv')
+
+# Quick preview
+print(df.shape)
+
+
