@@ -1,5 +1,16 @@
+# Kaggle data
 data/
 *.csv
-*.ipynb_checkpoints/
-.vscode/
+
+# Python
 __pycache__/
+*.pyc
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Temp files
+tempCodeRunnerFile.*
