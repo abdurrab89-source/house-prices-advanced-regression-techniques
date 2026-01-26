@@ -94,3 +94,22 @@ Log transformation of skewed numerical features
 | Lasso Regression     | ~0.1269     |
 | XGBoost (tuned)      | ~0.1230     |
 | **CatBoost (tuned)** | **~0.1207** |
+
+🗂 Project Structure
+house-prices/
+│
+├── data/
+│   ├── train.csv
+│   ├── test.csv
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── features.py
+│   ├── train.py
+│
+├── notebooks/
+│   └── eda.ipynb
+│
+├── models/
+├── requirements.txt
+└── README.md
