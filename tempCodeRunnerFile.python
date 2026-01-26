@@ -22,9 +22,13 @@ from sklearn.ensemble import RandomForestClassifier
 # For reproducibility
 RANDOM_STATE = 42
 
-pd.read_csv('C:\Users\abdul\OneDrive\Desktop\LISRC-EXM\Data Science and Machine Learning Exam\Python - Task\loan.csv') = pd.read_csv
-# Replace 'train.csv' with your actual training file path
-df = pd.read_csv('train.csv')
+import os
+
+# Use a relative path for datasets so the project is Kaggle/portfolio-friendly
+DATA_PATH = '.'
+# Load train and test using os.path.join for portability
+train_df = pd.read_csv(os.path.join(DATA_PATH, 'train.csv'))
+test_df  = pd.read_csv(os.path.join(DATA_PATH, 'test.csv'))
 
 # Quick preview
 print(df.shape)

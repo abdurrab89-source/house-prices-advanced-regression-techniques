@@ -3,7 +3,7 @@
 	"tasks": [
 		{
 			"type": "Live Preview",
-			"workspacePath": "c:\\KC\\house-prices-advanced-regression-techniques",
+			"workspacePath": "${workspaceFolder}",
 			"problemMatcher": [],
 			"label": "Live Preview: Run Server",
 			"group": {
