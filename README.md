@@ -67,21 +67,30 @@ To use this project, follow these steps:
 3. Run the cells in order to preprocess the data, train the model, and make predictions.
 4. The predictions will be saved in the `output.csv` file.
 
-## Contributing
-Contributions are welcome! To contribute to this project, follow these steps:
-1. Fork the repository.
-2. Create a new branch for your feature or bug fix.
-3. Make the necessary changes and commit them.
-4. Push your branch to your forked repository.
-5. Submit a pull request describing your changes.
+🧠 Feature Engineering
 
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+Key engineered features include:
 
----
+House age & renovation age
 
-## Acknowledgements
-- Kaggle for the dataset
-- [Scikit-learn](https://scikit-learn.org/) for the regression algorithms
-- [Pandas](https://pandas.pydata.org/) and [NumPy](https://numpy.org/) for data manipulation
-- [Matplotlib](https://matplotlib.org/) and [Seaborn](https://seaborn.pydata.org/) for data visualization
+Total square footage (basement + floors)
+
+Weighted bathroom count
+
+Binary amenity flags (garage, basement, pool)
+
+Ordinal quality mappings
+
+Neighborhood price encoding
+
+Log transformation of skewed numerical features
+
+
+
+🧪 Models & Validation
+| Model                | CV RMSE     |
+| -------------------- | ----------- |
+| Ridge Regression     | ~0.1279     |
+| Lasso Regression     | ~0.1269     |
+| XGBoost (tuned)      | ~0.1230     |
+| **CatBoost (tuned)** | **~0.1207** |
