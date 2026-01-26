@@ -1,3 +1,9 @@
+venv/
+__pycache__/
+models/
+*.pkl
+*.csv
+
 # Kaggle data
 data/
 *.csv
@@ -14,3 +20,5 @@ __pycache__/
 
 # Temp files
 tempCodeRunnerFile.*
+
+
